@@ -35,7 +35,7 @@ Every project here follows the same rule: messy real-world data in, tested pipel
 
 - **[Construction Job Cost Pipeline](https://github.com/SejalKhade/construction-job-cost-pipeline)** ingests daily field cost and schedule files with PySpark, models them in dbt, and orchestrates with Dagster. Every bad row lands in quarantine with a reason; a dbt test proves nothing is lost. `PySpark` `dbt` `Dagster` `DuckDB`
 - **[Recon Sentry](https://github.com/SejalKhade/recon-sentry)** is a dbt reconciliation pipeline that detects 7 types of financial break across merchants, platform and servicers, with 48 dbt tests, runs on DuckDB and Snowflake, orchestrated in Prefect. `dbt` `DuckDB` `Snowflake` `Prefect`
-- **[Power Outage Risk Pipeline](https://github.com/SejalKhade/Power-Outage-Risk-Pipeline)** reduces 3.44M utility-storm records to 1,677 utilities across 28 MLflow experiments. The first models scored a suspicious ROC-AUC of 1.0; tracing it to leakage and removing it gave an honest 0.667. FastAPI, Docker, CI. `Python` `MLflow` `FastAPI` `Docker`
+- **[Power Outage Risk Pipeline](https://github.com/SejalKhade/Power-Outage-Risk-Pipeline)** runs 3.44M utility-storm records through a Bronze → Silver → Gold medallion pipeline (DuckDB single-machine; PySpark for cluster / EMR scale), orchestrated with Prefect and an Airflow DAG. dbt models Silver and Gold. The first models scored ROC-AUC = 1.0; tracing the leak to SAIDI-derived features corrected it to 0.667 across 28 MLflow experiments. SHAP explains per-utility risk drivers. Layers publish to S3 and are queryable in Athena, row-count verified end-to-end. [Live dashboard](https://sejjjallll-power-outage-risk-dashboard.hf.space) `PySpark` `Airflow` `dbt` `SHAP` `MLflow` `AWS S3` `FastAPI` `Docker`
 - **[Battery Cell QC Pipeline](https://github.com/SejalKhade/battery-cell-qc-pipeline)** runs 49,500 simulated sensor readings through a Bronze/Silver/Gold DuckDB pipeline with SPC limits and Isolation Forest, catching 14 of 15 defective cells with no healthy cell failed. `DuckDB` `scikit-learn` `Flask` `D3.js`
 - **[DFW Rooftop Solar & Grid Readiness](https://github.com/SejalKhade/DFW-Commercial-Rooftop-Solar-Energy-and-Grid-Readiness-Analysis-)** combines OpenStreetMap, Census, NREL and EPA data for 8,612 commercial buildings in 11 counties: 15.71M MWh/yr of solar potential and $19.56B install cost, shown in Folium and Power BI. `GeoPandas` `OSMnx` `Power BI`
 - **[Texas HSR + Robotaxi Cost Analysis](https://github.com/SejalKhade/Texas-HSR-Robotaxi-Transportation-Supply-Cost-Analysis)** joins 7 government datasets with Pandera checks and a 1,000-run Monte Carlo: HSR saves $102 per trip vs flying. 29 tests. [Live dashboard](https://texas-hsr-robotaxi-transportation-supply-cost-analysis-ybo8p2r.streamlit.app/) `DuckDB` `Pandera` `Streamlit`
@@ -64,7 +64,9 @@ Earlier BI work in SQL, Power BI and Excel ([sales analysis](https://github.com/
 
 **Analysis & stats:** `SQL` `Python` `R` `pandas` `statsmodels` `SciPy` `scikit-learn` · A/B and incrementality testing
 
-**Data engineering:** `dbt` `Snowflake` `DuckDB` `PySpark` `Dagster` `Prefect` `Pandera` · GitHub Actions CI
+**Data engineering:** `dbt` `Snowflake` `DuckDB` `PySpark` `Apache Airflow` `Dagster` `Prefect` `Pandera` · `AWS S3` `Athena` · GitHub Actions CI
+
+**ML & explainability:** `scikit-learn` `XGBoost` `LightGBM` `MLflow` `SHAP`
 
 **BI:** `Tableau` `Power BI` `DAX` `Excel` `Streamlit` `D3.js`
 
