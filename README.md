@@ -47,6 +47,7 @@ Every project here follows the same rule: messy real-world data in, tested pipel
 - **[Tier Deep](https://github.com/SejalKhade/tier-deep)** is a 4-agent LangGraph pipeline that maps a company's sub-tier supplier network from 10-K filings and SEC EDGAR, scoring every supplier link on 5 uncertainty signals instead of stating guesses as fact. `LangGraph` `Claude` `Streamlit`
 - **[Job Intelligence Agent](https://github.com/SejalKhade/job-intelligence-agent)** is a 6-node LangGraph agent that scores a resume against a job description and rewrites it, cutting per-role prep from 30-60 min to under 60 sec. `LangGraph` `Claude` `Streamlit`
 - **[EnterpriseAI Handoff Kit](https://github.com/SejalKhade/EnterpriseAI-Handoff-Kit)** monitors a RAG system after handover. Freshness-aware ranking raised retrieval precision from 0.62 to 0.89 with recall unchanged, and SHA-256 checks prove when embedded text has drifted. `ChromaDB` `Python` `Node`
+- **[Agentic AI-RAG](https://github.com/SejalKhade/Agentic_AI-RAG)** is a 6-LLM multi-agent RAG tutor chatbot built with crewAI and LangGraph: fine-tuning and RAGAS-driven prompt engineering cut hallucinations 60% and tripled response precision; parallelized GPT-3 web search speeds retrieval 1.5×; on-device Llama 3.2 + FAISS keeps all data fully private. `crewAI` `LangChain` `LangGraph` `FAISS` `Llama 3.2`
 - **[Greptile Noise Filter](https://github.com/SejalKhade/greptile-noise-filter)** scores AI code-review comments on grounding, actionability, specificity and severity, measuring precision and recall against labeled data instead of claiming them. `Claude` `Streamlit`
 
 ### 📦 Supply Chain & Operations
@@ -56,7 +57,7 @@ Every project here follows the same rule: messy real-world data in, tested pipel
 
 ### 📊 Also worth a look
 
-Earlier BI work in SQL, Power BI and Excel ([sales analysis](https://github.com/SejalKhade/Sales-analysis-dashboard_Sql), [e-commerce](https://github.com/SejalKhade/Sales-Analysis-Dashboard-Excel), [HR analytics](https://github.com/SejalKhade/Excel-HR_Analytics), [Prime Video](https://github.com/SejalKhade/Amazon-Prime-Video-Dashboard-using-Power-BI)) and classical ML ([retail forecasting](https://github.com/SejalKhade/Retail-sales-forecasting-), [heart disease risk](https://github.com/SejalKhade/Heart-Disease-Prediction-using-Machine-Learning)). Full list on the [repositories tab](https://github.com/SejalKhade?tab=repositories).
+Earlier BI work in SQL, Power BI and Excel ([sales analysis](https://github.com/SejalKhade/Sales-analysis-dashboard_Sql), [customer & product dashboard](https://github.com/SejalKhade/Customer-Product-Sales-Analysis-Dashboard), [e-commerce](https://github.com/SejalKhade/Sales-Analysis-Dashboard-Excel), [HR analytics](https://github.com/SejalKhade/Excel-HR_Analytics), [Prime Video](https://github.com/SejalKhade/Amazon-Prime-Video-Dashboard-using-Power-BI)) and classical ML ([retail forecasting](https://github.com/SejalKhade/Retail-sales-forecasting-), [heart disease risk](https://github.com/SejalKhade/Heart-Disease-Prediction-using-Machine-Learning)). Full list on the [repositories tab](https://github.com/SejalKhade?tab=repositories).
 
 ---
 
