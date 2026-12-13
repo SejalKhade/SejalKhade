@@ -1,14 +1,14 @@
 # Hi, I'm Sejal 👋
 
-**Data analyst and data engineer. I build pipelines, experiments and AI tools whose numbers hold up when someone checks them.**
+**Data engineer and analytics engineer specializing in energy, sustainability, and grid data. I build pipelines and BI solutions whose numbers hold up when finance, legal, or operations checks them.**
 
 🎓 M.S. Data Science, University of Texas at Arlington (May 2026)
 
 📍 Fremont, CA · open to relocating anywhere in the US
 
-🎯 Open to Data Analyst, Data Engineer, Analytics Engineer and AI Engineer roles
+🎯 Open to: Data Engineer · Analytics Engineer · Applied Scientist · Energy & Sustainability Data roles
 
-Every project here follows the same rule: messy real-world data in, tested pipeline in the middle, a decision someone can act on at the end. Where a result came out weaker than hoped, the README says so.
+Three projects in energy and utility data: grid reliability (EIA-861 + NOAA storm events), carbon accounting and HSR mode-shift analysis (ERCOT + EPA GHG factors), and rooftop solar potential with EPA eGRID CO₂ factors across 8,612 DFW buildings. Every project: real government data in, tested pipeline in the middle, a recommendation at the end.
 
 ---
 
@@ -17,7 +17,7 @@ Every project here follows the same rule: messy real-world data in, tested pipel
 | If you hire for | Look at | What it shows |
 |---|---|---|
 | **Analytics / Marketing** | [Email Campaign Incrementality](https://github.com/SejalKhade/email-campaign-incrementality) | A real 64,000-customer randomized email test: +7.7 pt visit lift (p < 0.001), $770 incremental revenue per 1,000 emails, and a targeting rule that cuts sends 45% while keeping 89% of lift. SQL, Python, R. |
-| **Data Engineering** | [Construction Job Cost Pipeline](https://github.com/SejalKhade/construction-job-cost-pipeline) | PySpark + dbt + Dagster ELT over $1.35B in budgets: 204,324 cost rows, 1,847 bad rows quarantined, 43 quality checks per run, earned value scores for 60 projects. |
+| **Data Engineering** | [Power Outage Risk Pipeline](https://github.com/SejalKhade/Power-Outage-Risk-Pipeline) | 3.44M utility-storm records through Bronze→Silver→Gold medallion pipeline; 28 MLflow experiments (ROC-AUC corrected 1.0→0.667 after leakage fix); dbt, Airflow DAG, PySpark, AWS S3+Athena, FastAPI. EIA-861 utility reliability + NOAA storm data. |
 | **AI Engineering** | [AgentGuard](https://github.com/SejalKhade/AgentGuard) | Pre-execution risk scorer for AI agent tool calls: 4 blast-radius tiers, human approval gates for destructive actions, 72 tests at ~99% coverage. |
 
 ---
@@ -65,7 +65,7 @@ Earlier BI work in SQL, Power BI and Excel ([sales analysis](https://github.com/
 
 **Analysis & stats:** `SQL` `Python` `R` `pandas` `statsmodels` `SciPy` `scikit-learn` · A/B and incrementality testing
 
-**Data engineering:** `dbt` `Snowflake` `DuckDB` `PySpark` `Apache Airflow` `Dagster` `Prefect` `Pandera` · `AWS S3` `Athena` · GitHub Actions CI
+**Data engineering:** `dbt` `Snowflake` `DuckDB` `PySpark` `Databricks` `Apache Airflow` `Dagster` `Prefect` `Pandera` · `AWS S3` `Athena` · `Power BI` · GitHub Actions CI
 
 **ML & explainability:** `scikit-learn` `XGBoost` `LightGBM` `MLflow` `SHAP`
 
