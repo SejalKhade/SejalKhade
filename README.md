@@ -4,7 +4,7 @@
 
 M.S. Data Science, University of Texas at Arlington (May 2026) · Fremont, CA, open to relocate anywhere in the US
 
-[Portfolio](https://sejalkhade.github.io) · [LinkedIn](https://www.linkedin.com/in/sejallk/) · [All repositories](https://github.com/SejalKhade?tab=repositories)
+[Portfolio with live outputs](https://sejalkhade.github.io) · [LinkedIn](https://www.linkedin.com/in/sejallk/) · [All repositories](https://github.com/SejalKhade?tab=repositories)
 
 **Looking for:** Data Engineer · Analytics Engineer · Data Analyst · Applied AI roles
 
@@ -16,8 +16,8 @@ Each one has a README with the problem, the method, the result and how to run it
 
 | Project | What it does | Result | Data | Stack |
 |---|---|---|---|---|
-| [**Power Outage Risk Pipeline**](https://github.com/SejalKhade/Power-Outage-Risk-Pipeline) · [live demo](https://sejjjallll-power-outage-risk-dashboard.hf.space) | Predicts high-risk electric utilities in 50 states | 3.44M records, Bronze→Silver→Gold. Caught a data leak: ROC-AUC fell from 1.0 to 0.667 once fixed, across 28 MLflow runs | Real (EIA-861, NOAA) | PySpark, dbt, Airflow, MLflow, SHAP, FastAPI, Docker, AWS/Azure |
-| [**Email Campaign Incrementality**](https://github.com/SejalKhade/email-campaign-incrementality) | Measures what email campaigns caused vs a no-email holdout | +7.7 pt visit lift (p < 0.001). A targeting rule cuts sends 45% and keeps 89% of the lift | Real (Hillstrom randomized test, 64K customers) | SQL, Python, R, DuckDB |
+| [**Power Outage Risk Pipeline**](https://github.com/SejalKhade/Power-Outage-Risk-Pipeline) · [live demo](https://sejjjallll-power-outage-risk-dashboard.hf.space) | Predicts high-risk electric utilities in 50 states | 3.44M records, Bronze→Silver→Gold. Caught a data leak: ROC-AUC fell from 1.0 to about 0.67 once fixed, across 28 MLflow runs | Real (EIA-861, NOAA) | PySpark, dbt, Airflow, MLflow, SHAP, FastAPI, Docker, AWS/Azure |
+| [**Email Campaign Incrementality**](https://github.com/SejalKhade/email-campaign-incrementality) | Measures what email campaigns caused vs a no-email holdout | +7.7 pt visit lift for the men's email and +4.5 for the women's (p < 0.001). A targeting rule cuts sends 45% and keeps 89% of the lift | Real (Hillstrom randomized test, 64K customers) | SQL, Python, R, DuckDB |
 | [**Recon Sentry**](https://github.com/SejalKhade/recon-sentry) | Finds financial breaks between merchants, platform and servicers | 7 break types, 48 dbt tests, runs on DuckDB and Snowflake | Synthetic | dbt, Snowflake, Prefect, CI |
 | [**DFW Rooftop Solar & Grid Readiness**](https://github.com/SejalKhade/DFW-Commercial-Rooftop-Solar-Energy-and-Grid-Readiness-Analysis-) | Ranks commercial buildings for solar investment | 8,612 buildings, 11 counties, 15.71M MWh/yr potential | Real (Census ACS5, NREL, OSM) | GeoPandas, Power BI, Folium |
 | [**Shipment Agent Orchestrator**](https://github.com/SejalKhade/shipment-agent-orchestrator) | Keeps parallel AI agents reliable through failures and crashes | Shipments delivered 33% → 99% with retries; crash-safe state; human escalation | Simulated | asyncio, SQLite, pytest |
